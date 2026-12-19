@@ -6,7 +6,7 @@ const url = process.env.MONGODB_URI;
 console.log('connecting to', url);
 mongoose
   .connect(url, { family: 4 })
-  .then((result) => console.log('Connected to mongodb'))
+  .then(() => console.log('Connected to mongodb'))
   .catch((error) => console.log('Error connecting to mongodb', error.message));
 
 const personSchema = new mongoose.Schema({
